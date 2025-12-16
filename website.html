@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>القرآن الكريم</title>
+</head>
+
+<body>
+    <script>
+    function toggleDarkMode() {
+        document.body.classList.toggle("dark");
+    }
+
+        </script>
+  
+    <audio id="clickSound">
+        <source src="click.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        const clickAudio = document.getElementById('clickSound');
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('click', () => {
+                clickAudio.currentTime = 0; // يبدأ من الأول لو ضغت بسرعة
+                clickAudio.play();
+            });
+        });
+    </script>
+
+<style>
+    button {
+        background-color: #444;
+        /* لون أساسي */
+        color: #fff;
+        /* لون النص */
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        /* الانتقال السلس */
+    }
+
+    button:hover {
+        background-color: #6a0dad;
+        /* يبقى بنفسجي لما hover */
+        transform: scale(1.1);
+        /* يكبر شوية */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        /* ظل خفيف */
+    }
+</style>
+
+
+
+
+<button button {
+    border-radius: 8px;
+    cursor: pointer;
+}
+ onclick="toggleDarkMode()" style="position:fixed;top:10px;right:10px;">
+    🌙 Dark Mode
+    <style>
+   
+button a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button a:visited {
+    color: inherit;
+}
+
+
+        @media (max-width: 768px) {
+    img {
+        width: 90% !important;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 10px;
+        margin: 4px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
+
+        .dark p[style*="color:red"] {
+    color: #ff6b6b !important;
+}
+
+.dark strong[style*="color:blue"] {
+    color: #4dabf7 !important;
+}
+
+        body {
+            background-color: #FFF8E1;
+            color: #000;
+            transition: 0.3s;
+        }
+    
+        .dark {
+            background-color: #121212;
+            color: #fff;
+        }
+    
+        .dark p {
+            color: #ddd;
+        }
+    
+        .dark strong {
+            color: #4dabf7;
+        }
+    
+        .dark h2 {
+            color: #f1f1f1;
+        }
+    
+        .dark button {
+            background-color: #1e1e1e;
+            color: white;
+            border: 1px solid #555;
+        }
+    </style>
+
+</button>
+
+    <!-- ================== الآيات ================== -->
+
+    <!-- تابع نفس البلوك لكل آية، غير فقط الرقم والملفات -->
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+
+                <a id="aya1"></a>
+                <h2>listen? 👇 (1 / 10)</h2>
+
+                <button onclick="playAudio1()">▶ Play</button>
+                <button onclick="pauseAudio1()">⏸ Pause</button>
+                <button onclick="stopAudio1()">⏹ Stop</button>
+                <button onclick="rewindAudio1()">⏪ Rewind</button>
+                <button onclick="forwardAudio1()">⏩ Forward</button>
+
+                <br><br>
+                <audio id="audio1">
+                    <source src="ayaا.mp3" type="audio/mpeg">
+                </audio>
+
+                <br><br>
+                <img src="ayah.png" width="300"><br><br>
+
+                <p style="color:rgb(255, 0, 0);"><strong>التفسير:</strong>يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه ألزموا أنفسكم بالعمل بطاعة الله واجتناب معصيته، وداوموا على ذلك وإن لم
+                يستجب الناس لكم، فإذا فعلتم ذلك فلا يضركم ضلال مَن ضلَّ إذا لزمتم طريق الاستقامة، وأمرتم بالمعروف ونهيتم عن المنكر، إلى
+                الله مرجعكم جميعًا في الآخرة، فيخبركم بأعمالكم، ويجازيكم عليه
+             **
+
+                يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه إذا قرب الموت من أحدكم، فلْيُشْهِد على وصيته اثنين أمينين من المسلمين أو
+                آخرين من غير المسلمين عند الحاجة، وعدم وجود غيرهما من المسلمين، تُشهدونهما إن أنتم سافرتم في الأرض فحلَّ بكم الموت، وإن
+                ارتبتم في شهادتهما فقفوهما من بعد الصلاة -أي صلاة المسلمين، وبخاصة صلاة العصر-، فيقسمان بالله قسمًا خالصًا لا يأخذان به
+                عوضًا من الدنيا، ولا يحابيان به ذا قرابة منهما، ولا يكتمان به شهادة لله عندهما، وأنهما إن فَعَلا ذلك فهما من المذنبين.
+            
+            
+            
+            </p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>> ال الشوكاني رحمه الله : "قال مكيّ: هذه الآيات الثلاث عند,
+                أهل المعاني من أشكل ما في القرآن إعراباً ومعنى وحكماً. قال ابن
+                عطية: هذا كلام من لم يقع له النتاج في تفسيرها، وذلك بين من كتابه رحمه الله، يعني من كتاب مكي. قال القرطبي: ما ذكره مكي
+                ذكره أبو جعفر النحاس قبله أيضاً. قال السعد في حاشيته على الكشاف: واتفقوا على أنها أصعب ما في القرآن إعراباً ونظماً
+                وحكماً" أ.هـ.
+</p>
+                <hr>
+                <button><a href="#aya2" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+
+    <!-- ================== الآية 2 ================== -->
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+
+                <a id="aya2"></a>
+                <h2>listen? 👇 (2 / 10)</h2>
+
+                <button onclick="playAudio2()">▶ Play</button>
+                <button onclick="pauseAudio2()">⏸ Pause</button>
+                <button onclick="stopAudio2()">⏹ Stop</button>
+                <button onclick="rewindAudio2()">⏪ Rewind</button>
+                <button onclick="forwardAudio2()">⏩ Forward</button>
+
+                <br><br>
+                <audio id="audio2">
+                    <source src="aya2.mp3" type="audio/mpeg">
+                </audio>
+
+                <br><br>
+                <img src="ayah2.png" width="300"><br><br>
+
+                <p style="color:red;"><strong>التفسير:</strong>وبعض الناس يبيع نفسه طلبًا لرضا الله عنه، بالجهاد في سبيله، والتزام طاعته. والله رءوف بالعباد، يرحم عباده المؤمنين رحمة
+                واسعة في عاجلهم وآجلهم، فيجازبهم أحسن الجزاء.
+…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>يفهم الناس لفظ "يشرى" بأنه يشترى، ولكن الحقيقة أن معناه "يبيع".…</p>
+                <hr>
+                <button><a href="#aya1" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya3" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+
+    <!-- ================== الآيات 3 إلى 9 ================== -->
+    <!-- انسخ نفس البلوك وعدّل الرقم والملفات -->
+    <!-- مثال للآية 3 -->
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+
+                <a id="aya3"></a>
+                <h2>listen? 👇 (3 / 10)</h2>
+
+                <button onclick="playAudio3()">▶ Play</button>
+                <button onclick="pauseAudio3()">⏸ Pause</button>
+                <button onclick="stopAudio3()">⏹ Stop</button>
+                <button onclick="rewindAudio3()">⏪ Rewind</button>
+                <button onclick="forwardAudio3()">⏩ Forward</button>
+
+                <br><br>
+                <audio id="audio3">
+                    <source src="aya3.mp3" type="audio/mpeg">
+                </audio>
+
+                <br><br>
+                <img src="ayah3.png" width="300"><br><br>
+
+                <p style="color:red;"><strong>التفسير:</strong>الآية "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبَّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا"
+                (البقرة: 124) تشير إلى اختبار الله لإبراهيم من خلال تكاليف معينة، وقد أتمها بإخلاص. بعد ذلك، قال الله لإبراهيم إنه
+                سيجعله إمامًا للناس، مما يدل على مكانته العالية في الدين.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>تبرز صعوبة الآية في تداخل الفاعل والمفعول، مما يستلزم فهمًا دقيقًا للسياق لمعرفة من هو المختبر ومن هم المعتبرون من
+                الصالحين.…</p>
+                <hr>
+                <button><a href="#aya2" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya4" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya4"></a>
+                <h2>listen? 👇 (4 / 10)</h2>
+    
+                <button onclick="playAudio4()">▶ Play</button>
+                <button onclick="pauseAudio4()">⏸ Pause</button>
+                <button onclick="stopAudio4()">⏹ Stop</button>
+                <button onclick="rewindAudio4()">⏪ Rewind</button>
+                <button onclick="forwardAudio4()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio4">
+                    <source src="aya4.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah4.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong>وقوله ( وَمِنَ النَّاسِ وَالدَّوَابِّ وَالأنْعَامِ مُخْتَلِفٌ أَلْوَانُهُ كَذَلِكَ ) كما من الثمرات والجبال مختلف ألوانه
+                بالحمرة والبياض والسواد والصفرة، وغير ذلك.
+                وبنحو الذي قلنا في ذلك قال أهل التأويل.
+                * ذكر من قال ذلك:
+                حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة في قوله ( أَلَمْ تَرَ أَنَّ اللَّهَ أَنـزلَ مِنَ السَّمَاءِ مَاءً
+                فَأَخْرَجْنَا بِهِ ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا ) أحمر وأخضر وأصفر ( وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ ) أي: طرائق
+                بيض ( وَحُمْرٌ مُخْتَلِفٌ أَلْوَانُهَا ) أي: جبال حمر وبيض (وَغَرَابِيبُ سُودٌ) هو الأسود يعني لونه كما اختلف ألوان هذه
+                اختلف ألوان الناس والدواب والأنعام كذلك.
+                حُدثت عن الحسين، قال: سمعت أبا معاذ يقول: أخبرنا عبيد، قال: سمعت الضحاك يقول في قوله ( وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ )
+                طرائق بيض وحمر وسود، وكذلك الناس مختلف ألوانهم.
+                حدثنا عمرو بن عبد الحميد الآملي، قال: ثنا مروان، عن جويبر عن الضحاك قوله ( وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ ) قال: هي
+                طرائق حمر وسود.
+                وقوله ( إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ) يقول تعالى ذكره: إنما يخاف الله فيتقي عقابه بطاعته
+                العلماء، بقدرته على ما يشاء من شيء، وأنه يفعل ما يريد، لأن من علم ذلك أيقن بعقابه على معصيته؛ فخافه ورهبه خشية منه أن
+                يعاقبه.
+                وبنحو الذي قلنا في ذلك قال أهل التأويل.
+                * ذكر من قال ذلك:
+                حدثني علي قال: ثنا عبد الله قال: ثني معاوية، عن علي، عن ابن عباس قوله ( إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ
+                الْعُلَمَاءُ ) قال: الذين يعلمون أن الله على كل شيء قدير.
+                حدثنا بشر، قال: ثنا يزيد، قال: ثنا سعيد، عن قتادة قوله ( إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ) قال: كان
+                يقال: كفى بالرهبة علمًا.
+                وقوله (إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ) يقول تعالى ذكره: إن الله عزيز في انتقامه ممن كفر به غفور لذنوب من آمن به وأطاعه.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>تتسم الآية بتداخل المعاني بين من يقوم بالفعل ومن يشمله الفعل، مما يتطلب تدبرًا دقيقًا لفهم المقصود والأثر على المخاطبين.</p>
+                <hr>
+                <button><a href="#aya3" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya5" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya5"></a>
+                <h2>listen? 👇 (5 / 10)</h2>
+    
+                <button onclick="playAudio5()">▶ Play</button>
+                <button onclick="pauseAudio5()">⏸ Pause</button>
+                <button onclick="stopAudio5()">⏹ Stop</button>
+                <button onclick="rewindAudio5()">⏪ Rewind</button>
+                <button onclick="forwardAudio5()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio5">
+                    <source src="aya5.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah5.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong> يا من آمنتم بالله واتبعتم رسوله محمدًا صلى الله عليه وسلم إذا تعاملتم بدَيْن إلى وقت معلوم فاكتبوه؛ حفظًا للمال ودفعًا
+                للنزاع. ولْيقُم بالكتابة رجل أمين ضابط، ولا يمتنع مَن علَّمه الله الكتابة عن ذلك، ولْيقم المدين بإملاء ما عليه من
+                الدَّيْن، وليراقب ربه، ولا ينقص من دينه شيئا. فإن كان المدين محجورًا عليه لتبذيره وإسرافه، أو كان صغيرًا أو مجنونًا، أو
+                لا يستطيع النطق لخرس به أو عدم قدرة كاملة على الكلام، فليتولَّ الإملاء عن المدين القائم بأمره، واطلبوا شهادة رجلين
+                مسلمَيْن بالِغَيْن عاقلَيْن من أهل العدالة. فإن لم يوجد رجلان، فاطلبوا شهادة رجل وامرأتين ترضون شهادتهم، حتى إذا
+                نَسِيَتْ إحداهما ذكَّرتها الأخرى، وعلى الشهداء أن يجيبوا مَن دعاهم إلى الشهادة، وعليهم أداؤها إذا ما دعوا إليها، ولا
+                تَمَلُّوا من كتابة الدَّين قليلا أو كثيرًا إلى وقته المعلوم. ذلكم أعدل في شرع الله وهديه، وأعظم عونًا على إقامة الشهادة
+                وأدائها، وأقرب إلى نفي الشك في جنس الدَّين وقدره وأجله. لكن إن كانت المسألة مسألة بيع وشراء، بأخذ سلعة ودفع ثمنها في
+                الحال، فلا حاجة إلى الكتابة، ويستحب الإشهاد على ذلك منعًا للنزاع والشقاق، ومن الواجب على الشاهد والكاتب أداء الشهادة على
+                وجهها والكتابة كما أمر الله. ولا يجوز لصاحب الحق ومَن عليه الحق الإضرار بالكُتَّاب والشهود، وكذلك لا يجوز للكُتَّاب
+                والشهود أن يضارُّوا بمن احتاج إلى كتابتهم أو شهادتهم، وإن تفعلوا ما نهيتم عنه فإنه خروج عن طاعة الله، وعاقبة ذلك حالَّة
+                بكم. وخافوا الله في جميع ما أمركم به، ونهاكم عنه، ويعلمكم الله جميع ما يصلح دنياكم وأخراكم. والله بكل شيء عليم، فلا يخفى
+                عليه شيء من أموركم، وسيجازيكم على ذلك.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>تتسم الآية بطولها وتداخل الأحكام المالية فيها، بين من يكتب الدين ومن يلتزم به، وبين الشهود والمستحقين، مما يتطلب تدبرًا
+                دقيقًا لفهم المقصود والأثر على المعنيين بالأمر.</p>
+                <hr>
+                <button><a href="#aya4" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya6" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya6"></a>
+                <h2>listen? 👇 (6 / 10)</h2>
+    
+                <button onclick="playAudio6()">▶ Play</button>
+                <button onclick="pauseAudio6()">⏸ Pause</button>
+                <button onclick="stopAudio6()">⏹ Stop</button>
+                <button onclick="rewindAudio6()">⏪ Rewind</button>
+                <button onclick="forwardAudio6()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio6">
+                    <source src="aya6.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah6.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong>تبيّن هذه الآيات أحكام الطلاق والعدة والرجعة بين الزوجين، فتوضح أن للمرأة المطلقة عدة زمنية يجب عليها التزامها، وأن
+                للزوج حق المراجعة ما دامت في العدة إذا قصد الإصلاح. كما تؤكد الآيات وجوب المعاشرة بالمعروف، وتحرم الإضرار أو التعسف في
+                استعمال حق الطلاق. وتبيّن أن الطلاق المسموح به هو الطلاق الذي يتيح فرصة للمراجعة، أما الطلاق الثالث فيترتب عليه فراق
+                نهائي حتى تنكح المرأة زوجًا غيره نكاحًا صحيحًا.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>تتسم هذه الآيات بتعدد الأحكام المتعلقة بالطلاق والرجعة والعدة، مع تداخل الخطاب بين الزوجين وتنوع الحالات الشرعية
+                المذكورة، مما يتطلب تدبرًا دقيقًا لفهم المقصود وتحديد الحكم المناسب لكل حالة.</p>
+                <hr>
+                <button><a href="#aya5" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya7" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya7"></a>
+                <h2>listen? 👇 (7 / 10)</h2>
+    
+                <button onclick="playAudio7()">▶ Play</button>
+                <button onclick="pauseAudio7()">⏸ Pause</button>
+                <button onclick="stopAudio7()">⏹ Stop</button>
+                <button onclick="rewindAudio7()">⏪ Rewind</button>
+                <button onclick="forwardAudio7()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio7">
+                    <source src="aya7.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah7.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong>الرجال قوَّامون على توجيه النساء ورعايتهن، بما خصهم الله به من خصائص القِوامَة والتفضيل، وبما أعطوهن من المهور والنفقات.
+                فالصالحات المستقيمات على شرع الله منهن، مطيعات لله تعالى ولأزواجهن، حافظات لكل ما غاب عن علم أزواجهن بما اؤتمنَّ عليه
+                بحفظ الله وتوفيقه، واللاتي تخشون منهن ترفُّعهن عن طاعتكم، فانصحوهن بالكلمة الطيبة، فإن لم تثمر معهن الكلمة الطيبة،
+                فاهجروهن في الفراش، ولا تقربوهن، فإن لم يؤثر فعل الهِجْران فيهن، فاضربوهن ضربًا لا ضرر فيه، فإن أطعنكم فاحذروا ظلمهن،
+                فإن الله العليَّ الكبير وليُّهن، وهو منتقم ممَّن ظلمهنَّ وبغى عليهن.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>تتسم الآية بتعدد الأحكام والتنظيم الأسري، مع ألفاظ تحتمل أكثر من فهم، مما يتطلب تدبرًا للسياق الشرعي الكامل.…</p>
+                <hr>
+                <button><a href="#aya6" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya8" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya8"></a>
+                <h2>listen? 👇 (8 / 10)</h2>
+    
+                <button onclick="playAudio8()">▶ Play</button>
+                <button onclick="pauseAudio8()">⏸ Pause</button>
+                <button onclick="stopAudio8()">⏹ Stop</button>
+                <button onclick="rewindAudio8()">⏪ Rewind</button>
+                <button onclick="forwardAudio8()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio8">
+                    <source src="aya8.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah8.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong>والله سبحانه وتعالى هو الذي أوجد لكم بساتين: منها ما هو مرفوع عن الأرض كالأعناب، ومنها ما هو غير مرفوع، ولكنه قائم على
+                سوقه كالنخل والزرع، متنوعًا طعمه، والزيتون والرمان متشابهًا منظره، ومختلفًا ثمره وطعمه. كلوا -أيها الناس- مِن ثمره إذا
+                أثمر، وأعطوا زكاته المفروضة عليكم يوم حصاده وقطافه، ولا تتجاوزوا حدود الاعتدال في إخراج المال وأكل الطعام وغير ذلك. إنه
+                تعالى لا يحب المتجاوزين حدوده بإنفاق المال في غير وجهه.…</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>شمل أحكام الزرع والثمار والذبائح، مع ذكر تفاصيل دقيقة لكل حكم، وتداخل المعاني بين العبادات والمعاملات، ما يجعل التدبر
+                صعبًا.</p>
+                <hr>
+                <button><a href="#aya7" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya9" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+    
+                <a id="aya9"></a>
+                <h2>listen? 👇 (9 / 10)</h2>
+    
+                <button onclick="playAudio9()">▶ Play</button>
+                <button onclick="pauseAudio9()">⏸ Pause</button>
+                <button onclick="stopAudio9()">⏹ Stop</button>
+                <button onclick="rewindAudio9()">⏪ Rewind</button>
+                <button onclick="forwardAudio9()">⏩ Forward</button>
+    
+                <br><br>
+                <audio id="audio9">
+                    <source src="aya9.mp3" type="audio/mpeg">
+                </audio>
+    
+                <br><br>
+                <img src="ayah9.png" width="300"><br><br>
+    
+                <p style="color:red;"><strong>التفسير:</strong>ولو جعلنا هذا القرآن الذي أنزلناه عليك -أيها الرسول- أعجميًا، لقال المشركون: هلا بُيِّنتْ آياته، فنفقهه ونعلمه، أأعجمي
+                هذا القرآن، ولسان الذي أنزل عليه عربي؟ هذا لا يكون. قل لهم -أيها الرسول-: هذا القرآن للذين آمنوا بالله ورسوله هدى من
+                الضلالة، وشفاء لما في الصدور من الشكوك والأمراض، والذين لا يؤمنون بالقرآن في آذانهم صمم من سماعه وتدبره، وهو على قلوبهم
+                عَمًى، فلا يهتدون به، أولئك المشركون كمن يُنادى، وهو في مكان بعيد لا يسمع داعيًا، ولا يجيب مناديًا.</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>سبب صعوبة كلمة ﴿أَأَعْجَمِيٌّ﴾ في الآية يرجع إلى أن فيها همزتين متتاليتين في كلمة واحدة؛ الأولى همزة استفهام والثانية همزة قطع، وحكمهما في رواية حفص هو تحقيق الهمزتين نطقًا دون تسهيل أو إبدال. هذا الاجتماع الدقيق للهمزتين في أول الكلمة يوقع كثيرًا من القرّاء في الخطأ، فيُدمجون الهمزتين أو ينطقونهما كهمزة واحدة، مما يؤدي إلى خلل في الأداء التجويدي ويُضعف المعنى البلاغي القائم على الاستفهام الإنكاري، لذلك تُعَدّ الكلمة من المواضع التي يكثر الخطأ فيها رغم بساطة لفظها ظاهرًا.</p>
+                <hr>
+                <button><a href="#aya8" style="text-decoration:none;">⬅ رجوع</a></button>
+                <button><a href="#aya10" style="text-decoration:none;">التالي ➡</a></button>
+            </td>
+        </tr>
+    </table>
+
+
+
+
+
+
+
+    <!-- كرر نفس البلوك لكل آية حتى 9 -->
+
+    <!-- ================== الآية 10 ================== -->
+    <table width="100%" height="100%">
+        <tr>
+            <td align="center" valign="middle">
+
+                <a id="aya10"></a>
+                <h2>listen? 👇 (10 / 10)</h2>
+
+                <button onclick="playAudio10()">▶ Play</button>
+                <button onclick="pauseAudio10()">⏸ Pause</button>
+                <button onclick="stopAudio10()">⏹ Stop</button>
+                <button onclick="rewindAudio10()">⏪ Rewind</button>
+                <button onclick="forwardAudio10()">⏩ Forward</button>
+
+                <br><br>
+                <audio id="audio10">
+                    <source src="aya10.mp3" type="audio/mpeg">
+                </audio>
+
+                <br><br>
+                <img src="ayah10.png" width="300"><br><br>
+
+                <p style="color:red;"><strong>التفسير:</strong> لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ الْبَيِّنَةُ(1)
+                
+                التفسير المختصر:
+                لم يكن الذين كفروا من اليهود والنصارى والمشركين مفارقين إجماعهم واتفاقهم على الكفر حتى يأتيهم برهان واضح، وحجة جَلِيَّة.
+                تفسير الجلالين:
+                «لم يكن الذين كفروا من» للبيان «أهل الكتاب والمشركين» أي عبدة الأصنام عطف على أهل «منفكين» خبر يكن، أي زائلين عما هم
+                عليه «حتى تأتيهم» أي أتتهم «البينة» أي الحجة الواضحة وهي محمد صلى الله عليه وسلم.
+                تفسير السعدي:
+                يقول تعالى: لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ أي: [من] اليهود والنصارى وَالْمُشْرِكِينَ من سائر
+                أصناف الأمم.
+                مُنْفَكِّينَ عن كفرهم وضلالهم الذي هم عليه، أي: لا يزالون في غيهم وضلالهم، لا يزيدهم مرور السنين إلا كفرًا.
+                حَتَّى تَأْتِيَهُمُ الْبَيِّنَةُ الواضحة، والبرهان الساطع.
+                
+                رَسُولٌ مِّنَ اللَّهِ يَتْلُو صُحُفًا مُّطَهَّرَةً(2)
+                
+                التفسير المختصر:
+                هذا البرهان الواضح والحجة الجَلِيَّة هو رسول من عند الله بعثه يقرأ صحفًا مطهرة لا يمسها إلا المطهرون.
+                تفسير الجلالين:
+                «رسول من الله» بدل من البينة وهو النبي صلى الله عليه وسلم «يتلو صحفاً مطهرة» من الباطل.
+                تفسير السعدي:
+                ثم فسر تلك البينة فقال: رَسُولٌ مِنَ اللَّهِ أي: أرسله الله، يدعو الناس إلى الحق، وأنزل عليه كتابًا يتلوه، ليعلم الناس
+                الحكمة ويزكيهم، ويخرجهم من الظلمات إلى النور يَتْلُو صُحُفًا مُطَهَّرَةً أي: محفوظة عن قربان الشياطين، لا يمسها إلا
+                المطهرون، لأنها في أعلى ما يكون من الكلام.
+                
+                فِيهَا كُتُبٌ قَيِّمَةٌ(3)
+                
+                التفسير المختصر:
+                في تلك الصحف أخبار صدق وأحكام عدل، ترشد الناس إلى ما فيه صلاحهم ورشدهم.
+                تفسير الجلالين:
+                «فيها كتب» أحكام مكتوبة «قيمة» مستقيمة، أي يتلو مضمون ذلك وهو القرآن، فمنهم من آمن به ومنهم من كفر.
+                تفسير السعدي:
+                فِيهَا أي: في تلك الصحف كُتُبٌ قَيِّمَةٌ أي: أخبار صادقة، وأوامر عادلة تهدي إلى الحق وإلى صراط مستقيم، فإذا جاءتهم هذه
+                البينة، فحينئذ يتبين طالب الحق ممن ليس له مقصد في طلبه، فيهلك من هلك عن بينة، ويحيا من حي عن بينة.
+                
+                وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ(4)
+                
+                التفسير المختصر:
+                وما اختلف اليهود الذين أُعْطوا التوراة، والنصارى الذين أُعْطوا الإنجيل، إلا من بعد ما بعث الله نبيَّه إليهم، فمنهم من
+                أسلم، ومنهم من تَمَادى في كفره مع علمه بصدق نبيه.
+                تفسير الجلالين:
+                «وما تفرق الذين أوتوا الكتاب» في الإيمان به «إلا من بعد ما جاءتهم البينة» أي هو صلى الله عليه وسلم أو القرآن الجائي به
+                معجزة له وقبل مجيئه صلى الله عليه وسلم كانوا مجتمعين على الإيمان به إذا جاءه فحسده من كفر به منهم.
+                تفسير السعدي:
+                وإذا لم يؤمن أهل الكتاب لهذا الرسول وينقادوا له، فليس ذلك ببدع من ضلالهم وعنادهم، فإنهم ما تفرقوا واختلفوا وصاروا
+                أحزابًا إِلَّا مِنْ بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ التي توجب لأهلها الاجتماع والاتفاق، ولكنهم لرداءتهم ونذالتهم، لم
+                يزدهم الهدى إلا ضلالًا، ولا البصيرة إلا عمى، مع أن الكتب كلها جاءت بأصل واحد، ودين واحد.
+                
+                وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا
+                الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ(5)
+                
+                التفسير المختصر:
+                ويظهر جرم وعناد اليهود والنصارى أنهم ما أمروا في هذا القرآن إلا بما أمروا به في كتابيهم من عبادة الله وحده، ومجانبة
+                الشرك، وإقامة الصلاة وإعطاء الزكاة، فما أمروا به هو الدين المستقيم الذي لا اعوجاج فيه.
+                تفسير الجلالين:
+                «وما أمروا» في كتابهم التوراة والإنجيل «إلا ليعبدوا الله» أي أن يعبدوه فحذفت أن وزيدت اللام «مخلصين له الدين» من الشرك
+                «حنفاء» مستقيمين على دين إبراهيم ودين محمد إذا جاء فكيف كفروا به «ويقيموا الصلاة ويؤتوا الزكاة وذلك دين» الملة
+                «القيِّمة» المستقيمة.
+                تفسير السعدي:
+                فما أمروا في سائر الشرائع إلا أن يعبدوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ أي: قاصدين بجميع عباداتهم الظاهرة والباطنة وجه
+                الله، وطلب الزلفى لديه، حُنَفَاءَ أي: معرضين [مائلين] عن سائر الأديان المخالفة لدين التوحيد.
+                وخص الصلاة والزكاة [بالذكر] مع أنهما داخلان في قوله لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لفضلهما وشرفهما، وكونهما العبادتين
+                اللتين من قام بهما قام بجميع شرائع الدين.
+                وَذَلِكَ أي التوحيد والإخلاص في الدين، هو دِينُ الْقَيِّمَةِ أي: الدين المستقيم، الموصل إلى جنات النعيم، وما سواه فطرق
+                موصلة إلى الجحيم.
+                
+                إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا ۚ أُولَٰئِكَ هُمْ
+                شَرُّ الْبَرِيَّةِ(6)
+                
+                التفسير المختصر:
+                إن الذين كفروا - من اليهود والنصارى ومن المشركين - يدخلون يوم القيامة في جهنم ماكثين فيها أبدًا، أولئك هم شرّ الخليقة؛
+                لكفرهم بالله، وتكذيبهم رسوله.
+                تفسير الجلالين:
+                «إن الذين كفروا من أهل الكتاب والمشركين في نار جهنم خالدين فيها» حال مقدرة، أي مقدرا خلودهم فيها من الله تعالى «أولئك هم
+                شر البرية».
+                تفسير السعدي:
+                ثم ذكر جزاء الكافرين بعدما جاءتهم البينة، فقال: إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي
+                نَارِ جَهَنَّمَ قد أحاط بهم عذابها، واشتد عليهم عقابها، خَالِدِينَ فِيهَا لا يفتر عنهم العذاب، وهم فيها مبلسون،
+                أُولَئِكَ هُمْ شَرُّ الْبَرِيَّةِ لأنهم عرفوا الحق وتركوه، وخسروا الدنيا والآخرة.
+                
+                إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ(7)
+                
+                التفسير المختصر:
+                إن الذين آمنوا بالله وعملوا الأعمال الصالحات أولئك هم خير الخليقة.
+                تفسير الجلالين:
+                «إن الذين آمنوا وعملوا الصالحات أولئك هم خير البرية» الخليقة.
+                تفسير السعدي:
+                إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَئِكَ هُمْ خَيْرُ الْبَرِيَّةِ لأنهم عبدوا الله وعرفوه، وفازوا
+                بنعيم الدنيا والآخرة.
+                
+                جَزَاؤُهُمْ عِندَ رَبِّهِمْ جَنَّاتُ عَدْنٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۖ رَّضِيَ
+                اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِيَ رَبَّهُ(8)
+                
+                التفسير المختصر:
+                ثوابهم عند ربهم سبحانه وتعالى جنات تجري الأنهار من تحت قصورها وأشجارها، ماكثين فيها أبدًا، رضي الله عنهم لما آمنوا به
+                وأطاعوه، ورضوا عنه لما نالهم من رحمته، هذه الرحمة ينالها من خاف ربه، فامتثل أمره، واجتنب نهيه.
+                تفسير الجلالين:
+                «جزاؤهم عند ربهم جنات عدن» إقامة «تجرى من تحتها الأنهار خالدين فيها أبدا رضي الله عنهم» بطاعته «ورضوا عنه» بثوابه «ذلك
+                لمن خشي ربه» خاف عقابه فانتهى عن معصيته تعالى.
+                تفسير السعدي:
+                جَزَاؤُهُمْ عِنْدَ رَبِّهِمْ جَنَّاتُ عَدْنٍ أي: جنات إقامة، لا ظعن فيها ولا رحيل، ولا طلب لغاية فوقها، تَجْرِي مِنْ
+                تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ فرضي عنهم بما قاموا به من
+                مراضيه، ورضوا عنه، بما أعد لهم من أنواع الكرامات وجزيل المثوبات ذَلِكَ الجزاء الحسن لِمَنْ خَشِيَ رَبَّهُ أي: لمن خاف
+                الله، فأحجم عن معاصيه، وقام بواجباته[تمت بحمد لله]</p>
+                <hr>
+                <strong style="color:blue;">سبب الصعوبة</strong>
+                <p>سبب صعوبة سورة البينة يعود إلى وجود تشابهٍ لفظيٍّ واضح بين آياتها، مع تكرارٍ في الألفاظ والمعاني، ولا سيما في المقارنة
+                بين أوصاف الكافرين وأوصاف المؤمنين.
+                كما أن تكرار بعض التراكيب مثل الإشارة بـ «أولئك»، ووصف «شرّ البرية» و**«خير البرية»** قد يؤدي إلى التباسٍ لدى القارئ،
+                خاصة أثناء الحفظ أو التلاوة، نظرًا لقِصَر السورة وتقارب ألفاظها.</p>
+                <hr>
+                <button><a href="#aya9" style="text-decoration:none;">⬅ رجوع</a></button>
+            </td>
+        </tr>
+    </table>
+
+    <!-- ================== JS للأصوات ================== -->
+    <script>
+        var audio1 = document.getElementById("audio1");
+        var audio2 = document.getElementById("audio2");
+        var audio3 = document.getElementById("audio3");
+        var audio4 = document.getElementById("audio4");
+        var audio5 = document.getElementById("audio5");
+        var audio6 = document.getElementById("audio6");
+        var audio7 = document.getElementById("audio7");
+        var audio8 = document.getElementById("audio8");
+        var audio9 = document.getElementById("audio9");
+        var audio10 = document.getElementById("audio10");
+
+        function playAudio1() { audio1.play(); } function pauseAudio1() { audio1.pause(); }
+        function stopAudio1() { audio1.pause(); audio1.currentTime = 0; }
+        function rewindAudio1() { audio1.currentTime -= 5; }
+        function forwardAudio1() { audio1.currentTime += 5; }
+
+        function playAudio2() { audio2.play(); } function pauseAudio2() { audio2.pause(); }
+        function stopAudio2() { audio2.pause(); audio2.currentTime = 0; }
+        function rewindAudio2() { audio2.currentTime -= 5; }
+        function forwardAudio2() { audio2.currentTime += 5; }
+
+        function playAudio3() { audio3.play(); } function pauseAudio3() { audio3.pause(); }
+        function stopAudio3() { audio3.pause(); audio3.currentTime = 0; }
+        function rewindAudio3() { audio3.currentTime -= 5; }
+        function forwardAudio3() { audio3.currentTime += 5; }
+        
+            function playAudio4() { audio4.play(); } function pauseAudio4() { audio4.pause(); }
+            function stopAudio4() { audio4.pause(); audio4.currentTime = 0; }
+            function rewindAudio4() { audio4.currentTime -= 5; }
+            function forwardAudio4() { audio4.currentTime += 5; }
+            
+                function playAudio5() { audio5.play(); } function pauseAudio5() { audio5.pause(); }
+                function stopAudio5() { audio5.pause(); audio5.currentTime = 0; }
+                function rewindAudio5() { audio5.currentTime -= 5; }
+                function forwardAudio5() { audio5.currentTime += 5; }
+                
+                    function playAudio6() { audio6.play(); } function pauseAudio6() { audio6.pause(); }
+                    function stopAudio6() { audio6.pause(); audio6.currentTime = 0; }
+                    function rewindAudio6() { audio6.currentTime -= 5; }
+                    function forwardAudio6() { audio6.currentTime += 5; }
+                    
+                        function playAudio7() { audio7.play(); } function pauseAudio7() { audio7.pause(); }
+                        function stopAudio7() { audio7.pause(); audio7.currentTime = 0; }
+                        function rewindAudio7() { audio7.currentTime -= 5; }
+                        function forwardAudio7() { audio7.currentTime += 5; }
+                        
+                            function playAudio8() { audio8.play(); } function pauseAudio8() { audio8.pause(); }
+                            function stopAudio8() { audio8.pause(); audio8.currentTime = 0; }
+                            function rewindAudio8() { audio8.currentTime -= 5; }
+                            function forwardAudio8() { audio8.currentTime += 5; }
+                            
+                                function playAudio9() { audio9.play(); } function pauseAudio9() { audio9.pause(); }
+                                function stopAudio9() { audio9.pause(); audio9.currentTime = 0; }
+                                function rewindAudio9() { audio9.currentTime -= 5; }
+                                function forwardAudio9() { audio9.currentTime += 5; }
+
+        /* كرر نفس الدوال لكل آية حتى audio10 */
+        function playAudio10() { audio10.play(); } function pauseAudio10() { audio10.pause(); }
+        function stopAudio10() { audio10.pause(); audio10.currentTime = 0; }
+        function rewindAudio10() { audio10.currentTime -= 5; }
+        function forwardAudio10() { audio10.currentTime += 5; }
+    </script>
+
+</body>
+
+</html>

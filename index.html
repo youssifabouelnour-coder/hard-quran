@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>هوم بيج قرآني 😇</title>
+    <style>
+        body {
+            background-color: #FFF8E1;
+            /* لون فاتح */
+            color: #222;
+            font-family: 'Amiri', serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            transition: 0.5s;
+        }
+
+        header {
+            padding: 40px 20px;
+            background-color: #f0e1c9;
+            border-bottom: 3px solid #d4b56f;
+            transition: 0.5s;
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #6a0dad;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #b23e3e;
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: #fff;
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #b23e3e;
+            transform: scale(1.05);
+        }
+
+        main {
+            padding: 30px;
+            transition: 0.5s;
+        }
+
+        main p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* Dark mode styles */
+        body.dark {
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+        }
+
+        header.dark {
+            background-color: #333;
+            border-bottom: 3px solid #6a0dad;
+        }
+
+        button.dark {
+            background-color: #b23e3e;
+            color: #fff;
+        }
+
+        button.dark:hover {
+            background-color: #6a0dad;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark');
+            document.getElementById('header').classList.toggle('dark');
+            document.querySelectorAll('button').forEach(btn => btn.classList.toggle('dark'));
+
+            // تغيير لون نصوص الهيدر والـ main
+            if (document.body.classList.contains('dark')) {
+                document.querySelector('header h1').style.color = '#FFD700'; // ذهبي
+                document.querySelector('header p').style.color = '#FFB347'; // برتقالي فاتح
+                document.querySelector('main h1').style.color = '#FF69B4'; // وردي
+                document.querySelector('main h3').style.color = '#F5DEB3'; // بيج فاتح
+            } else {
+                document.querySelector('header h1').style.color = '#6a0dad';
+                document.querySelector('header p').style.color = '#b23e3e';
+                document.querySelector('main h1').style.color = '#943dd1';
+                document.querySelector('main h3').style.color = '#222';
+            }
+        }
+    </script>
+
+
+    <header id="header">
+        <h1>أهلا بيك في هوم بيج قرآني 😇</h1>
+        <p>هنا للتعريف عن الموقع</p>
+    <!-- اعمل كده -->
+    <a href="website.html">
+        <button>ابدأ</button>
+    </a>
+
+        <button onclick="alert('انا شخص غير مهم بالمره كنت طفشان فاقترح عليا شخص عمل هذا الموقع ')">من انا؟ </button>
+    <button onclick="window.open('https://wa.me/+966548785269', '_blank')">
+        تواصل معي على واتساب
+    </button>
+
+
+        <br>
+        <button onclick="toggleDarkMode()">🌙 دارك مود</button>
+    </header>
+
+    <main>
+        <p>
+        <h1 style="color: #943dd1;">فكرة الموقع </h1>
+        <h3>موقع القران الكريم هو موقع يظهر لك بعض الايات الصعبة من القران الكريم ويظهر ايضا تفسيرها و سبب صعوبتها من حيث
+            التفسير اوالاعراب او اي شيء </h3>
+        <h4>
+            <img src="quran.png" alt="لا توجد صورة" width="600" height="500">
+        
+        </h4>
+        </p>
+
+    </main>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark');
+            document.getElementById('header').classList.toggle('dark');
+            document.querySelectorAll('button').forEach(btn => btn.classList.toggle('dark'));
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FFF8E1;
+            color: #222;
+            /* لون النص العادي */
+            font-family: 'Amiri', serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            transition: 0.5s;
+        }
+
+        /* Dark mode styles */
+        body.dark {
+            background-color: #1a1a1a;
+            color: #FFD700;
+            /* لون النص في الدارك مود */
+        }
+
+        header,
+        main,
+        p {
+            transition: 0.5s;
+        }
+    </style>
+
+
+</body>
+
+</html>
